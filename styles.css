@@ -75,7 +75,7 @@ body {
 .hero-wave { position:absolute; bottom:-1px; left:0; right:0; height: 60px; background: linear-gradient(to bottom, transparent, var(--bg)); }
 
 /* Stats */
-.stat-card { display:grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1rem; background: var(--card); border-radius: 16px; padding: 1rem; box-shadow: 0 10px 25px color-mix(in oklab, var(--text) 10%, transparent); align-self: start; }
+.stat-card { display:grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1rem; background: var(--card); border-radius: 16px; padding: 1rem; box-shadow: 0 10px 35px color-mix(in oklab, var(--text) 10%, transparent); align-self: start; }
 .stat { text-align:center; }
 .stat-num { font-size: 1.8rem; font-weight: 800; display:block; }
 .stat-label { font-size: .85rem; color: var(--muted); }
