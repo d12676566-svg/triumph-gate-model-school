@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Triumphgate Model School</title>
+  <meta name="description" content="Triumphgate Model School — Building Future Leaders" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <img src="assets/logo.jpg" alt="Triumphgate Model School logo" class="logo" />
+        <div>
+          <h1>Triumphgate Model School</h1>
+          <p class="tagline">Building Future Leaders</p>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list" aria-label="Toggle navigation">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+        <ul id="nav-list" class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#history">History</a></li>
+          <li><a href="#facilities">Facilities</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#admissions">Admissions</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><button id="themeToggle" class="btn btn-ghost" aria-label="Toggle theme">🌓</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero reveal" id="home">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h2>Where curiosity meets character.</h2>
+          <p>
+            At Triumphgate Model School, we nurture young minds to become confident, creative, and compassionate leaders.
+          </p>
+          <div class="actions">
+            <a href="#admissions" class="btn btn-primary">Apply Now</a>
+            <a href="#about" class="btn btn-outline">Learn More</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img src="assets/logo.jpg" alt="School crest" />
+        </div>
+      </div>
+      <div class="hero-wave" aria-hidden="true"></div>
+    </section>
+
+    <!-- About -->
+    <section class="about section reveal" id="about">
+      <div class="container grid-2">
+        <div>
+          <h3 class="section-title">About Us</h3>
+          <p>
+            Triumphgate Model School is dedicated to academic excellence and character formation. We provide an inspiring learning environment that helps students excel in academics, sports, and leadership.
+          </p>
+          <ul class="features">
+            <li>Qualified and caring teachers</li>
+            <li>Safe, modern learning spaces</li>
+            <li>Strong co‑curricular programs</li>
+          </ul>
+        </div>
+        <div class="stat-card">
+          <div class="stat"><span class="stat-num" data-count="2013">0</span><span class="stat-label">Founded</span></div>
+          <div class="stat"><span class="stat-num" data-count="3">0</span><span class="stat-label">School Sections</span></div>
+          <div class="stat"><span class="stat-num" data-count="8">0</span><span class="stat-label">Rooms Added (2017)</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- History (from user info) -->
+    <section class="section alt reveal" id="history">
+      <div class="container">
+        <h3 class="section-title">Our History</h3>
+        <div class="timeline">
+          <div class="t-item">
+            <h4>September 2013</h4>
+            <p>The school started with about 17 students in JSS1, 30 students in Primary 4 & 5, and 20 students in Nursery, operating from a 3‑bedroom flat with about four teaching staff.</p>
+          </div>
+          <div class="t-item">
+            <h4>Nov–Dec 2013</h4>
+            <p>The first four downstairs classrooms were put in place to support our growing student body.</p>
+          </div>
+          <div class="t-item">
+            <h4>Sept–Oct 2016</h4>
+            <p>The complementary four downstairs classrooms were added, completing the ground floor.</p>
+          </div>
+          <div class="t-item">
+            <h4>September 2017</h4>
+            <p>The first floor of eight rooms was added, expanding our capacity and offerings.</p>
+          </div>
+          <div class="t-item">
+            <h4>2016 Rainy Season</h4>
+            <p>We planted our first set of economic trees and flowers and built a fish pond. Today, our campus features a variety of plants—from cash crops and fruit trees to economic plants studied in Economics and Agriculture.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Facilities -->
+    <section class="section reveal" id="facilities">
+      <div class="container">
+        <h3 class="section-title">Facilities</h3>
+        <div class="cards">
+          <article class="card">
+            <h4>Football Fields</h4>
+            <p>Two to three full‑size fields support training and inter‑house sports.</p>
+          </article>
+          <article class="card">
+            <h4>Basketball & Volleyball</h4>
+            <p>A basketball ring and volleyball court encourage teamwork and fitness.</p>
+          </article>
+          <article class="card">
+            <h4>Modern Classrooms</h4>
+            <p>State‑of‑the‑art classrooms designed for comfort and confidence—because our students are future leaders.</p>
+          </article>
+          <article class="card">
+            <h4>Green Campus</h4>
+            <p>Flower gardens, economic trees, and a fish pond create a vibrant, living laboratory.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery (placeholder images using CSS backgrounds) -->
+    <section class="section alt reveal" id="gallery">
+      <div class="container">
+        <h3 class="section-title">Campus Gallery</h3>
+        <div class="gallery">
+          <div class="g-item" data-caption="Learning in action"></div>
+          <div class="g-item" data-caption="Sports & teamwork"></div>
+          <div class="g-item" data-caption="Green & serene campus"></div>
+          <div class="g-item" data-caption="Modern classrooms"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Admissions -->
+    <section class="section reveal" id="admissions">
+      <div class="container grid-2">
+        <div>
+          <h3 class="section-title">Admissions</h3>
+          <p>We welcome enquiries for Nursery, Primary, and Secondary (JSS) classes. Book a campus tour or start your application below.</p>
+          <ul class="features">
+            <li>Scholarship opportunities</li>
+            <li>Entrance assessments</li>
+            <li>Guided campus tours</li>
+          </ul>
+        </div>
+        <form id="applyForm" class="form" novalidate>
+          <label>
+            <span>Parent/Guardian Name</span>
+            <input type="text" name="name" required placeholder="Full name" />
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required placeholder="you@example.com" />
+          </label>
+          <label>
+            <span>Child's Class of Interest</span>
+            <select name="class" required>
+              <option value="">Select a class…</option>
+              <option>Nursery</option>
+              <option>Primary 4</option>
+              <option>Primary 5</option>
+              <option>JSS1</option>
+            </select>
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="4" placeholder="Tell us more…"></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Submit Application</button>
+          <p id="applyMsg" class="form-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section reveal" id="faq">
+      <div class="container">
+        <h3 class="section-title">Frequently Asked Questions</h3>
+        <details>
+          <summary>Where is Triumphgate Model School located?</summary>
+          <p>We are proud to serve our community with a safe, accessible campus. Contact us for directions or to schedule a visit.</p>
+        </details>
+        <details>
+          <summary>What curricula do you use?</summary>
+          <p>We blend national standards with a holistic approach to character and skill development.</p>
+        </details>
+        <details>
+          <summary>Do you offer extracurricular activities?</summary>
+          <p>Yes — including sports, clubs, and leadership programs.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section alt reveal" id="contact">
+      <div class="container grid-2">
+        <div>
+          <h3 class="section-title">Contact Us</h3>
+          <p>Have questions? Send us a message and we’ll get back to you.</p>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> info@triumphgatemodelschool.edu</li>
+            <li><strong>Phone:</strong> +234-000-000-0000</li>
+            <li><strong>Motto:</strong> Building Future Leaders</li>
+          </ul>
+        </div>
+        <form id="contactForm" class="form" novalidate>
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button type="submit" class="btn btn-outline">Send Message</button>
+          <p id="contactMsg" class="form-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Back to top -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Triumphgate Model School. All rights reserved.</p>
+      <nav aria-label="Footer">
+        <a href="#home">Home</a>
+        <a href="#admissions">Admissions</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
